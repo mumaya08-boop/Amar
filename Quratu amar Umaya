@@ -1,0 +1,27 @@
+u<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quratu Amar Umaya</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Quratu Amar Umaya</h1>
+        <p>Selamat Datang di Website Kami</p>
+    </header>
+
+    <main>
+        <section class="content">
+            <h2>Tentang Kami</h2>
+            <p>Ini adalah website sederhana untuk Quratu Amar Umaya. Kamu bisa menambahkan informasi, foto, atau konten lainnya di sini.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Quratu Amar Umaya. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
